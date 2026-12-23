@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f3">
+  <meta name="description" content="ОНЭ Магазин. Ноутбук ONE 15, комплектации, характеристики и оформление заказа.">
+  <title>ONE 15 — ОНЭ Магазин</title>
+  <link rel="stylesheet" href="./style.css?v=3">
+  <script defer src="./shop.js?v=3"></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="ОНЭ Магазин, на главную"><span class="brand-mark" aria-hidden="true">✳</span>ОНЭ<span class="brand-shop">Магазин</span></a>
+      <nav aria-label="Главное меню"><a href="#catalog">Каталог</a><a href="#specs">Характеристики</a><a href="#delivery">Доставка</a></nav>
+      <button class="cart-button" data-open-cart>Корзина <span id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="catalog" aria-labelledby="product-name">
+      <div class="catalog-head">
+        <p class="eyebrow">Каталог / Ноутбуки</p>
+        <p class="demo">Демо-магазин</p>
+      </div>
+      <h1 id="product-name">15,6″ ноутбук ONE 15, графитовый</h1>
+      <div class="product">
+        <div class="gallery">
+          <button class="photo" id="open-photo" aria-label="Увеличить фотографию ноутбука">
+            <img id="product-photo" src="./one-15.png" alt="Открытый графитовый ноутбук ONE 15 с фиолетовой заставкой" width="1536" height="1024">
+            <span class="zoom" aria-hidden="true">↗</span>
+          </button>
+          <div class="gallery-caption"><span>ONE 15 / Графит</span><span>Изображение концепта</span></div>
+        </div>
+
+        <div class="product-info">
+          <p class="intro">Графитовый ноутбук для учёбы, работы и повседневных задач.</p>
+          <ul class="highlights" aria-label="Основные характеристики"><li>15,6″ IPS</li><li>Ryzen 5 7530U</li><li>16 ГБ ОЗУ</li></ul>
+          <fieldset class="variants">
+            <legend>Объём SSD</legend>
+            <label><input type="radio" name="variant" value="base" checked><span>512 ГБ</span></label>
+            <label><input type="radio" name="variant" value="plus"><span>1 ТБ</span></label>
+          </fieldset>
+        </div>
+        <aside class="purchase" aria-label="Покупка">
+            <div class="price-row"><strong id="product-price">59 990 ₽</strong><span>Демо-цена</span></div>
+            <div class="buy-actions"><button class="primary" id="buy">Купить</button><button class="outline" id="add">В корзину</button></div>
+            <a class="shipping" href="#delivery">Самовывоз бесплатно · Доставка от 490 ₽ <span aria-hidden="true">↗</span></a>
+            <p class="sound-note">При нажатии «Купить» прозвучит резкий звук.</p>
+        </aside>
+      </div>
+    </section>
+
+    <div class="details">
+      <section id="specs" aria-labelledby="specs-title">
+        <h2 id="specs-title">Характеристики</h2>
+        <dl class="spec-list">
+          <div><dt>Экран</dt><dd>15,6″ IPS, 1920 × 1080</dd></div>
+          <div><dt>Процессор</dt><dd>AMD Ryzen 5 7530U</dd></div>
+          <div><dt>Оперативная память</dt><dd>16 ГБ DDR4</dd></div>
+          <div><dt>Накопитель</dt><dd id="spec-storage">SSD 512 ГБ</dd></div>
+          <div><dt>Графика</dt><dd>AMD Radeon Graphics</dd></div>
+          <div><dt>Цвет корпуса</dt><dd>Графитовый</dd></div>
+          <div><dt>Операционная система</dt><dd>Без ОС</dd></div>
+        </dl>
+      </section>
+      <section id="delivery" aria-labelledby="delivery-title">
+        <h2 id="delivery-title">Доставка и оплата</h2>
+        <dl class="spec-list">
+          <div><dt>Самовывоз</dt><dd>Бесплатно</dd></div>
+          <div><dt>Курьер</dt><dd>490 ₽ за заказ</dd></div>
+          <div><dt>Оплата</dt><dd>Тестовое оформление</dd></div>
+        </dl>
+        <p class="notice">Заказы сохраняются в этом браузере. Списаний и отправки товара нет.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="wrap site-footer"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">✳</span>ОНЭ<span class="brand-shop">Магазин</span></a><button class="text-button" id="history">Мои заказы</button></footer>
+  <p id="toast" class="toast" role="status"></p>
+
+  <dialog id="reveal-dialog" aria-label="Монстр">
+    <svg viewBox="-500 -420 1000 840" aria-hidden="true">
+      <defs>
+        <radialGradient id="eye"><stop stop-color="#fff"/><stop offset=".57" stop-color="#fff6db"/><stop offset=".73" stop-color="#a23323"/><stop offset="1" stop-color="#000"/></radialGradient>
+        <linearGradient id="fang" x2="0.22" y2="1"><stop stop-color="#290400"/><stop offset=".25" stop-color="#a77c56"/><stop offset=".55" stop-color="#ece1c7"/><stop offset="1" stop-color="white"/></linearGradient>
+      </defs>
+      <g id="eyes"></g><g id="upper"></g><g id="lower"></g>
+    </svg>
+    <button class="close" data-close aria-label="Закрыть и остановить звук">×</button>
+  </dialog>
+  <dialog id="game"><button class="close" data-close aria-label="Закрыть">×</button>
+    <h2>Попробуйте сыграть в эту игру про Lux Maxing</h2>
+    <a class="primary" href="https://www.roblox.com/discover/?Keyword=Lux%20Maxing" target="_blank" rel="noopener">Найти в Roblox ↗</a>
+  </dialog>
+  <audio id="reveal-audio" src="./gdfgdgf.mp3" preload="auto"></audio>
+  <dialog id="photo-dialog" class="photo-dialog" aria-label="Фотография ноутбука">
+    <button class="close" data-close aria-label="Закрыть фотографию">×</button>
+    <img src="./one-15.png" alt="Ноутбук ONE 15 крупным планом" width="1536" height="1024">
+  </dialog>
+  <dialog id="shop-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head"><h2 id="dialog-title">Корзина</h2><button class="close" data-close aria-label="Закрыть">×</button></div>
+    <div class="dialog-body" id="cart-view">
+      <div id="cart-items"></div>
+      <div class="dialog-actions" id="cart-actions"><p class="total">Товары <strong id="cart-total"></strong></p><button class="primary" id="checkout">Оформить заказ</button></div>
+    </div>
+    <form class="dialog-body" id="checkout-form" hidden>
+      <fieldset class="delivery-options">
+        <legend>Получение</legend>
+        <label><input type="radio" name="shipping" value="pickup" checked> Самовывоз <span>0 ₽</span></label>
+        <label><input type="radio" name="shipping" value="courier"> Курьер <span>490 ₽</span></label>
+      </fieldset>
+      <label class="field" id="address-field" hidden>Тестовый адрес доставки<input id="address" name="address" maxlength="160" placeholder="Например, ул. Примерная, 1"></label>
+      <p class="notice">Это демонстрационный заказ. Адрес используется только в форме и не сохраняется.</p>
+      <p class="total">Итого <strong id="checkout-total"></strong></p>
+      <button class="primary" type="submit">Подтвердить демо-заказ</button>
+      <button class="text-button" type="button" id="back-to-cart">← Вернуться в корзину</button>
+      <p id="checkout-error" class="accent" role="alert" hidden></p>
+    </form>
+    <div class="dialog-body" id="success-view" hidden>
+      <p class="order-number" id="order-number"></p>
+      <p id="success-details"></p>
+      <button class="primary" id="view-orders">Мои заказы</button>
+    </div>
+    <div class="dialog-body" id="history-view" hidden></div>
+  </dialog>
+</body>
+</html>
